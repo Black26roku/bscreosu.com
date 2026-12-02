@@ -3,54 +3,75 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BSCRE @ Ohio State</title>
-  <meta name="description" content="Black Students in Commercial Real Estate at The Ohio State University">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="icon" href="assets/img/favicon.ico">
+  <title>Internship Board | BSCRE @ Ohio State</title>
+  <meta name="description" content="Explore commercial real estate internship opportunities shared by BSCRE at The Ohio State University.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="container nav">
-    <div class="brand"><a href="index.html">BSCRE @ OSU</a></div>
-    <label for="menuToggle" class="brand">☰</label>
-    <input type="checkbox" id="menuToggle" style="display:none">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="team.html">Team</a></li>
-      <li><a href="internships.html">Internship Board</a></li>
-      <li><a href="join.html">Join</a></li>
-    </ul>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html">BSCRE @ OSU</a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="team.html">Team</a>
+        <a class="active" href="internships.html" aria-current="page">Internship Board</a>
+        <a href="join.html">Join</a>
+      </nav>
+    </div>
   </header>
 
-  <section class="container section">
-    <h1>Internship Board</h1>
-    <p class="lead">Filter opportunities by location, GPA, and class year. Maintained by the Academic Chair.</p>
-    <div class="notice" style="margin:12px 0">
-      To connect a Google Sheet with filters, create a view in <strong>AwesomeTable</strong> and paste its embed code below.
-    </div>
-    <!-- Replace the iframe src with your AwesomeTable embed URL -->
-    <div style="aspect-ratio: 16/9; border:1px solid #eee; border-radius:12px; overflow:hidden">
-      <iframe
-        src="https://view-awesome-table.com/your-embed-id"
-        style="width:100%;height:100%;border:0"
-        allowfullscreen
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </div>
-    <div class="section">
-      <h2>How to update</h2>
-      <ol style="margin-left:18px">
-        <li>Edit the linked Google Sheet (add new rows for internships).</li>
-        <li>Your AwesomeTable view updates automatically.</li>
-        <li>No site code changes needed.</li>
-      </ol>
-    </div>
-  </section>
+  <main>
+    <section class="lead-hero">
+      <div class="wrap">
+        <h1 class="lead-title">Internship Board</h1>
+        <p class="lead-subtitle">
+          Explore commercial real estate opportunities. The board is maintained
+          by the BSCRE Academic Chair.
+        </p>
+      </div>
+    </section>
 
-  <footer class="container footer">
-    <div>© <span id="yr"></span> Black Students in Commercial Real Estate — The Ohio State University</div>
+    <section class="internship-section">
+      <div class="wrap">
+        <div class="internship-note">
+          <strong>Looking for an opportunity?</strong>
+          <p>
+            Use the board’s filters to browse internships by location, GPA,
+            class year, or other criteria.
+          </p>
+        </div>
+
+        <div class="internship-embed">
+          <iframe
+            src="https://view-awesome-table.com/your-embed-id"
+            title="BSCRE internship opportunities"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <section class="internship-update" aria-labelledby="update-heading">
+          <h2 id="update-heading">How the board is updated</h2>
+          <ol>
+            <li>New opportunities are added to the linked Google Sheet.</li>
+            <li>The AwesomeTable view displays the updated information.</li>
+            <li>The website does not need to be edited for each new listing.</li>
+          </ol>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      © <span id="yr"></span> Black Students in Commercial Real Estate — The Ohio State University
+    </div>
   </footer>
+
   <script>
-    document.getElementById('yr').textContent = new Date().getFullYear();
+    document.getElementById("yr").textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
