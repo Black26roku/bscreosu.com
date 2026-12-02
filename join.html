@@ -3,43 +3,110 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BSCRE @ Ohio State</title>
-  <meta name="description" content="Black Students in Commercial Real Estate at The Ohio State University">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="icon" href="assets/img/favicon.ico">
+  <title>Join | BSCRE @ Ohio State</title>
+  <meta name="description" content="Join Black Students in Commercial Real Estate at The Ohio State University.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="container nav">
-    <div class="brand"><a href="index.html">BSCRE @ OSU</a></div>
-    <label for="menuToggle" class="brand">☰</label>
-    <input type="checkbox" id="menuToggle" style="display:none">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="team.html">Team</a></li>
-      <li><a href="internships.html">Internship Board</a></li>
-      <li><a href="join.html">Join</a></li>
-    </ul>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html">BSCRE @ OSU</a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="team.html">Team</a>
+        <a href="internships.html">Internship Board</a>
+        <a class="active" href="join.html" aria-current="page">Join</a>
+      </nav>
+    </div>
   </header>
 
-  <section class="container section">
-    <h1>Join BSCRE</h1>
-    <p class="lead">Fill out the interest form to receive meeting invites and internship resources.</p>
-    <p><a class="cta" href="https://forms.gle/your-google-form-id" target="_blank">Open Interest Form</a></p>
-    <div class="section">
-      <h2>Membership Requirements</h2>
-      <ul style="margin-left:18px">
-        <li>Open to all Ohio State students</li>
-        <li>Interest in commercial real estate (no prior experience required)</li>
-        <li>Commitment to inclusive, professional conduct</li>
-      </ul>
-    </div>
-  </section>
+  <main>
+    <section class="join-hero-photo">
+      <div class="wrap join-hero-content">
+        <p class="join-eyebrow">Get involved</p>
+        <h1 class="join-title">Join BSCRE</h1>
+        <p class="join-subtitle">
+          Fill out our interest form to receive meeting invitations and
+          commercial real estate internship resources.
+        </p>
+      </div>
+    </section>
 
-  <footer class="container footer">
-    <div>© <span id="yr"></span> Black Students in Commercial Real Estate — The Ohio State University</div>
+    <section class="join-panel">
+      <div class="wrap join-grid">
+        <article class="join-card-main">
+          <div class="join-card-main-header">
+            <div class="join-card-icon" aria-hidden="true">✉</div>
+            <h2>Complete the interest form</h2>
+          </div>
+
+          <p class="join-card-text">
+            Share your interest with us, and we’ll send you information about
+            meetings, events, and opportunities.
+          </p>
+
+          <a
+            class="join-action"
+            href="https://forms.gle/your-google-form-id"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open Interest Form
+          </a>
+
+          <p class="join-privacy">
+            The form opens in a new tab.
+          </p>
+
+          <div class="join-note">
+            <h3>Membership requirements</h3>
+            <p>
+              Membership is open to all Ohio State students. No prior
+              commercial real estate experience is required. Members are
+              expected to contribute to an inclusive and professional
+              community.
+            </p>
+          </div>
+        </article>
+
+        <aside class="join-side" aria-label="Membership information">
+          <article class="join-card-small">
+            <div class="join-card-small-icon" aria-hidden="true">🎓</div>
+            <div>
+              <h3>Open to Ohio State students</h3>
+              <p>Students from all majors and backgrounds are welcome.</p>
+            </div>
+          </article>
+
+          <article class="join-card-small">
+            <div class="join-card-small-icon" aria-hidden="true">🏙️</div>
+            <div>
+              <h3>No experience required</h3>
+              <p>We’ll help you explore commercial real estate and build your knowledge.</p>
+            </div>
+          </article>
+
+          <article class="join-card-small">
+            <div class="join-card-small-icon" aria-hidden="true">🤝</div>
+            <div>
+              <h3>Inclusive and professional</h3>
+              <p>Help us maintain a welcoming, respectful community.</p>
+            </div>
+          </article>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      © <span id="yr"></span> Black Students in Commercial Real Estate — The Ohio State University
+    </div>
   </footer>
+
   <script>
-    document.getElementById('yr').textContent = new Date().getFullYear();
+    document.getElementById("yr").textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
