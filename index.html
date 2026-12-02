@@ -1,100 +1,86 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BSCRE @ Ohio State</title>
-  <meta name="description" content="Black Students in Commercial Real Estate at The Ohio State University">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <title>BSCRE | Black Students in Commercial Real Estate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="index.html">BSCRE @ OSU</a>
-
-      <nav class="nav" aria-label="Primary navigation">
-        <a class="active" href="index.html">Home</a>
-        <a href="team.html">Team</a>
-        <a href="internships.html">Internship Board</a>
+      <div class="brand">BSCRE</div>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="leadership.html">Leadership</a>
         <a href="join.html">Join</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="hero-photo">
-        <div class="wrap">
-          <div class="hero-inner">
-            <p class="eyebrow">The Ohio State University</p>
-            <h1>Black Students in Commercial Real Estate</h1>
-            <p class="subtitle">
-              We empower Ohio State students to explore careers in development,
-              acquisitions, and CRE finance through education, networking, and
-              hands-on experience.
-            </p>
+    <!-- HERO -->
+    <section class="hero hero-photo">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">THE OHIO STATE UNIVERSITY</p>
+        <h1>Black Students in<br/>Commercial Real Estate</h1>
+        <p class="subtitle">
+          Education, community, and career access for Black students exploring commercial real estate.
+        </p>
 
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="join.html">Join BSCRE</a>
-              <a class="btn btn-secondary" href="internships.html">Internship Board</a>
-            </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="join.html">Get Involved</a>
+          <a class="btn btn-secondary" href="leadership.html">Meet the Team</a>
+        </div>
 
-            <div class="pill-row">
-              <span class="pill">Education</span>
-              <span class="pill">Networking</span>
-              <span class="pill">Experience</span>
-            </div>
+        <div class="pill-row">
+          <span class="pill">Development</span>
+          <span class="pill">Acquisitions</span>
+          <span class="pill">Real Estate Finance</span>
+          <span class="pill">Networking</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARDS -->
+    <section class="section">
+      <div class="wrap">
+        <div class="card-grid">
+          <div class="info-card">
+            <div class="icon-badge" aria-hidden="true">📚</div>
+            <h3>What We Do</h3>
+            <p>Workshops, deal breakdowns, guest speakers, and recruiting prep.</p>
+          </div>
+
+          <div class="info-card">
+            <div class="icon-badge" aria-hidden="true">👥</div>
+            <h3>Who It’s For</h3>
+            <p>Black students at OSU interested in CRE — beginner to advanced.</p>
+          </div>
+
+          <div class="info-card">
+            <div class="icon-badge" aria-hidden="true">🏙️</div>
+            <h3>Why It Matters</h3>
+            <p>We build representation and access through community + opportunity.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap">
-        <h2>What we do</h2>
-        <p>Workshops, alumni panels, modeling sessions, site tours, and internship prep geared toward commercial real estate careers.</p>
-
-        <div class="card-grid">
-          <article class="info-card">
-            <div class="icon-badge" aria-hidden="true">📚</div>
-            <h3>Education</h3>
-            <p>Foundations of CRE, underwriting, and case prep.</p>
-          </article>
-
-          <article class="info-card">
-            <div class="icon-badge" aria-hidden="true">🤝</div>
-            <h3>Networking</h3>
-            <p>Connect with professionals and OSU alumni in the industry.</p>
-          </article>
-
-          <article class="info-card">
-            <div class="icon-badge" aria-hidden="true">🏙️</div>
-            <h3>Experience</h3>
-            <p>Real projects, property tours, and deal discussions.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
+    <!-- CTA -->
     <section class="cta">
-      <div class="wrap">
-        <div class="cta-inner">
-          <h2>Get involved with BSCRE</h2>
-          <p>Explore commercial real estate careers and connect with the industry.</p>
-          <a class="btn btn-primary" href="join.html">Join BSCRE</a>
-        </div>
+      <div class="wrap cta-inner">
+        <h2>Ready to join BSCRE?</h2>
+        <p>Get updates on meetings, events, and opportunities.</p>
+        <a class="btn btn-primary" href="join.html">Join Now</a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="wrap">
-      © <span id="yr"></span> Black Students in Commercial Real Estate — The Ohio State University
+      <p>BSCRE · Black Students in Commercial Real Estate · The Ohio State University</p>
     </div>
   </footer>
-
-  <script>
-    document.getElementById("yr").textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
